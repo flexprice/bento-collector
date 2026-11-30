@@ -400,6 +400,7 @@ That publishes `ghcr.io/flexprice/bento-collector:v1.2.3`. Only a final release 
 | `FLEXPRICE_KAFKA_SASL_PASSWORD` | SASL password | From Confluent Cloud |
 | `FLEXPRICE_KAFKA_CONSUMER_GROUP` | Consumer group | `bento-flexprice-v1` |
 | `FLEXPRICE_KAFKA_DLQ_TOPIC` | Dead letter queue topic | `events-dlq` |
+| `FLEXPRICE_OUTPUT_KAFKA_COMPRESSION` | Producer compression for the GMK output in `custom-kafka-to-flexprice-clickhouse-gmk.yaml`: `none` (default) \| `snappy` \| `lz4` \| `gzip` \| `zstd`. `zstd` needs Kafka protocol 2.1.0+ (the default) and consumers that can decode it | `zstd` |
 
 **AWS MSK** (see [auth modes](#aws-msk-auth-modes)):
 
