@@ -213,6 +213,8 @@ output:
 
         client_id: ${FLEXPRICE_OUTPUT_KAFKA_CLIENT_ID:bento-billing-flexprice-output}
 
+        compression: ${FLEXPRICE_OUTPUT_KAFKA_COMPRESSION:none}
+
         # Maximum concurrent write requests for high throughput
         # Bento default is 64, use that for maximum speed
         max_in_flight: ${FLEXPRICE_OUTPUT_KAFKA_MAX_IN_FLIGHT:64}
