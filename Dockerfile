@@ -8,7 +8,7 @@
 # whole non-native build under QEMU emulation — and because main.go imports
 # bento/public/components/all (~3000 packages), an emulated arm64 build took
 # 40+ minutes in CI. Go cross-compiles natively, so this costs nothing.
-ARG GO_VERSION=1.26.6
+ARG GO_VERSION=1.26.10
 ARG ALPINE_VERSION=3.23
 FROM --platform=${BUILDPLATFORM} golang:${GO_VERSION}-alpine${ALPINE_VERSION} AS builder
 
