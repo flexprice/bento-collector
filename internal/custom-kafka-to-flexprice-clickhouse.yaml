@@ -239,6 +239,8 @@ output:
 
                   client_id: ${FLEXPRICE_OUTPUT_KAFKA_CLIENT_ID:bento-raw-events-producer}
 
+                  compression: ${FLEXPRICE_OUTPUT_KAFKA_COMPRESSION:none}
+
                   # Batch raw events into array of 100
                   batching:
                     count: ${FLEXPRICE_OUTPUT_KAFKA_BATCH_SIZE:100}
